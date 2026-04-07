@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DataBase</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="body-con">
+        <div class="form">
+            <h4>Create-Insert</h4>
+            <input required id="ism" placeholder="Ism kiriting..." type="text">
+            <input required id="hobby" placeholder="Hobby nomini kiriting..." type="text">
+            <input required id="yosh" placeholder="Yoshingiz nechida?" type="number">
+            <button onclick="Yuborish()" type="button">Yuborish</button>
+        </div>
+        <div class="olish">
+            <h4>Read-Select</h4>
+            <ul id="list">
+            </ul>
+        </div>
+    </div>
+    <button class="ol-btn" onclick="Olish()">Qo'shib o'qish</button>
+    <script src="script.js"></script>
+</body>
+
+</html>
